@@ -1,4 +1,4 @@
-# 🎬 CineSearch — Movie Search Web Application
+# 🎬 CineSearch - Movie Search Web Application
 
 CineSearch is a full-stack movie search web app built with **Python (Flask)** on
 the backend and **HTML / CSS / vanilla JavaScript** on the frontend. It lets you
@@ -16,17 +16,17 @@ and an internet connection.
 
 1. [What this project does](#1-what-this-project-does)
 2. [Project folder structure](#2-project-folder-structure)
-3. [Step 1 — Install Python](#step-1--install-python)
-4. [Step 2 — Install Git (optional but recommended)](#step-2--install-git-optional-but-recommended)
-5. [Step 3 — Get the project into VS Code](#step-3--get-the-project-into-vs-code)
-6. [Step 4 — Open the project folder in VS Code](#step-4--open-the-project-folder-in-vs-code)
-7. [Step 5 — Create a virtual environment](#step-5--create-a-virtual-environment)
-8. [Step 6 — Activate the virtual environment](#step-6--activate-the-virtual-environment)
-9. [Step 7 — Install project dependencies](#step-7--install-project-dependencies)
-10. [Step 8 — Get a free TMDb API key](#step-8--get-a-free-tmdb-api-key)
-11. [Step 9 — Create your `.env` configuration file](#step-9--create-your-env-configuration-file)
-12. [Step 10 — Run the application](#step-10--run-the-application)
-13. [Step 11 — Use the app](#step-11--use-the-app)
+3. [Step 1 - Install Python](#step-1--install-python)
+4. [Step 2 - Install Git (optional but recommended)](#step-2--install-git-optional-but-recommended)
+5. [Step 3 - Get the project into VS Code](#step-3--get-the-project-into-vs-code)
+6. [Step 4 - Open the project folder in VS Code](#step-4--open-the-project-folder-in-vs-code)
+7. [Step 5 - Create a virtual environment](#step-5--create-a-virtual-environment)
+8. [Step 6 - Activate the virtual environment](#step-6--activate-the-virtual-environment)
+9. [Step 7 - Install project dependencies](#step-7--install-project-dependencies)
+10. [Step 8 - Get a free TMDb API key](#step-8--get-a-free-tmdb-api-key)
+11. [Step 9 - Create your `.env` configuration file](#step-9--create-your-env-configuration-file)
+12. [Step 10 - Run the application](#step-10--run-the-application)
+13. [Step 11 - Use the app](#step-11--use-the-app)
 14. [Common errors and how to fix them](#common-errors-and-how-to-fix-them)
 15. [Useful VS Code terminal commands (cheat sheet)](#useful-vs-code-terminal-commands-cheat-sheet)
 16. [How the app works (architecture overview)](#how-the-app-works-architecture-overview)
@@ -41,12 +41,12 @@ and an internet connection.
 - Click any card to open a details panel with the overview, genres, top-billed
   actors, and a **Watch Trailer** button that opens the trailer on YouTube.
 - Toggle between **dark mode** (default) and **light mode**.
-- Fully responsive — works on desktop, tablet, and mobile screen sizes.
+- Fully responsive - works on desktop, tablet, and mobile screen sizes.
 - Shows a loading animation while data is being fetched.
 
 Movie data (posters, ratings, cast, trailers) comes from **The Movie Database
 (TMDb)**, a free, community-built movie database with a public API. You will
-need a free TMDb account and API key — instructions are below in
+need a free TMDb account and API key - instructions are below in
 [Step 8](#step-8--get-a-free-tmdb-api-key).
 
 ---
@@ -84,7 +84,7 @@ movie-search-app/
 
 ---
 
-## Step 1 — Install Python
+## Step 1 - Install Python
 
 Flask is a Python framework, so you need Python installed on your computer
 first.
@@ -95,12 +95,12 @@ first.
 3. Run the installer you downloaded.
    - **Windows:** On the very first installer screen, **check the box that
      says "Add Python to PATH"** at the bottom before clicking "Install Now".
-     This step is critical — if you skip it, your terminal won't recognize
+     This step is critical - if you skip it, your terminal won't recognize
      the `python` command later.
    - **macOS:** Run the downloaded `.pkg` file and click through the
-     installer (Continue → Continue → Install).
+     installer (Continue -> Continue -> Install).
 4. Verify the installation. Open a terminal:
-   - In VS Code, open the terminal with **View → Terminal** (or the shortcut
+   - In VS Code, open the terminal with **View -> Terminal** (or the shortcut
      `` Ctrl+` `` on Windows/Linux, `` Cmd+` `` on macOS).
    - Type the following and press Enter:
      ```
@@ -117,7 +117,7 @@ first.
 
 ---
 
-## Step 2 — Install Git (optional but recommended)
+## Step 2 - Install Git (optional but recommended)
 
 Git is only needed if you plan to download this project from a Git repository
 (e.g. GitHub) or want to track your own changes with version control. If you
@@ -138,14 +138,14 @@ you a ZIP file), you can **skip this step**.
 
 ---
 
-## Step 3 — Get the project into VS Code
+## Step 3 - Get the project into VS Code
 
 You have two options:
 
-**Option A — You already have the project folder** (e.g. extracted from a ZIP
+**Option A - You already have the project folder** (e.g. extracted from a ZIP
 file). Just remember where you saved it (e.g. `Desktop/movie-search-app`).
 
-**Option B — Cloning from a Git repository**, if this project is hosted on
+**Option B - Cloning from a Git repository**, if this project is hosted on
 GitHub or similar:
 ```
 git clone <the-repository-url>
@@ -154,29 +154,29 @@ cd movie-search-app
 
 ---
 
-## Step 4 — Open the project folder in VS Code
+## Step 4 - Open the project folder in VS Code
 
 1. Open **Visual Studio Code**.
-2. Click **File → Open Folder...** (macOS: **File → Open...**).
+2. Click **File -> Open Folder...** (macOS: **File -> Open...**).
 3. Browse to and select the `movie-search-app` folder (the one containing
    `app.py`).
 4. Click **Select Folder** (or **Open** on macOS).
 5. You should now see the file tree from
    [section 2](#2-project-folder-structure) in the Explorer panel on the
    left.
-6. Open the integrated terminal: menu **Terminal → New Terminal**, or the
+6. Open the integrated terminal: menu **Terminal -> New Terminal**, or the
    shortcut `` Ctrl+` `` (Windows/Linux) / `` Cmd+` `` (macOS). All the
    remaining commands in this guide are typed into that terminal panel,
    which opens already pointed at your project folder.
 
 > 💡 **Tip:** VS Code will likely prompt you to install the official
 > **Python extension** (by Microsoft) the first time it detects a `.py`
-> file. Click **Install** — it adds syntax highlighting, IntelliSense, and
+> file. Click **Install** - it adds syntax highlighting, IntelliSense, and
 > lets VS Code auto-detect your virtual environment.
 
 ---
 
-## Step 5 — Create a virtual environment
+## Step 5 - Create a virtual environment
 
 A **virtual environment** ("venv") is an isolated, self-contained copy of
 Python just for this project, so the packages you install don't clash with
@@ -197,12 +197,12 @@ python3 -m venv venv
 ```
 
 This creates a new folder called `venv/` inside your project (it's already
-excluded from Git via `.gitignore`). Nothing will print if it succeeds — you
+excluded from Git via `.gitignore`). Nothing will print if it succeeds - you
 will just see a new `venv` folder appear in the VS Code Explorer panel.
 
 ---
 
-## Step 6 — Activate the virtual environment
+## Step 6 - Activate the virtual environment
 
 You must **activate** the virtual environment every time you open a new
 terminal to work on this project. When it's active, your terminal prompt
@@ -240,7 +240,7 @@ or on macOS/Linux:
 
 ---
 
-## Step 7 — Install project dependencies
+## Step 7 - Install project dependencies
 
 With your virtual environment **active**, install all the required Python
 packages listed in `requirements.txt` (Flask, requests, python-dotenv) with
@@ -269,15 +269,15 @@ step.
 
 ---
 
-## Step 8 — Get a free TMDb API key
+## Step 8 - Get a free TMDb API key
 
 This app fetches all movie data (posters, ratings, cast, trailers) from
 **The Movie Database (TMDb)**, a free service. You need your own personal API
-key — it takes about 5 minutes to get one.
+key - it takes about 5 minutes to get one.
 
 1. Go to **https://www.themoviedb.org/** and click **Join TMDb** (top right)
    to create a free account. Verify your email if asked.
-2. Once logged in, click your profile icon (top right) → **Settings**.
+2. Once logged in, click your profile icon (top right) -> **Settings**.
 3. In the left sidebar of Settings, click **API**.
 4. Click **Create** (or **Request an API Key**) under "Request an API Key".
 5. Choose **Developer** (the free option for individual/non-commercial use).
@@ -288,25 +288,25 @@ key — it takes about 5 minutes to get one.
      while learning Flask."
    - Accept the terms of use.
 7. Submit the form. TMDb will generate your keys instantly on the same page.
-8. Copy the value labeled **"API Key (v3 auth)"** — it's a string of letters
+8. Copy the value labeled **"API Key (v3 auth)"** - it's a string of letters
    and numbers, e.g. `a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6`. This is what you'll
    put in your `.env` file in the next step.
 
 > 🔒 Treat this key like a password. Never commit it to a public GitHub
-> repository — the `.gitignore` file in this project already prevents your
+> repository - the `.gitignore` file in this project already prevents your
 > `.env` file from being tracked by Git.
 
 ---
 
-## Step 9 — Create your `.env` configuration file
+## Step 9 - Create your `.env` configuration file
 
 The project reads secret configuration (like your API key) from a file
 named `.env` in the project's root folder. This file is **not** included by
 default (it's excluded from version control for security), but a template
 called `.env.example` is provided.
 
-1. In the VS Code Explorer, right-click on `.env.example` → **Copy**, then
-   right-click the folder → **Paste**, and rename the copy to `.env`.
+1. In the VS Code Explorer, right-click on `.env.example` -> **Copy**, then
+   right-click the folder -> **Paste**, and rename the copy to `.env`.
 
    Or, do it from the terminal instead:
 
@@ -331,11 +331,11 @@ called `.env.example` is provided.
 4. Save the file (`Ctrl+S` / `Cmd+S`).
 
 > ⚠️ Make sure there are **no quotes and no spaces** around the value, e.g.
-> `TMDB_API_KEY=abc123` ✅ — **not** `TMDB_API_KEY = "abc123"` ❌.
+> `TMDB_API_KEY=abc123` ✅ - **not** `TMDB_API_KEY = "abc123"` ❌.
 
 ---
 
-## Step 10 — Run the application
+## Step 10 - Run the application
 
 With your virtual environment still active (prompt shows `(venv)`) and your
 `.env` file saved, start the Flask development server:
@@ -369,10 +369,10 @@ This tells you the app is live locally on port `5000`.
 
 ---
 
-## Step 11 — Use the app
+## Step 11 - Use the app
 
 1. Hold **Ctrl** (or **Cmd** on macOS) and click the
-   `http://127.0.0.1:5000` link in the VS Code terminal — or open your
+   `http://127.0.0.1:5000` link in the VS Code terminal - or open your
    browser manually and go to:
    ```
    http://127.0.0.1:5000
@@ -389,7 +389,7 @@ To stop the server at any time, click into the terminal and press
 
 Every time you come back to work on this project later, you only need to
 repeat **Step 6 (activate the virtual environment)** and **Step 10 (run
-`python app.py`)** — Steps 1, 2, 5, 7, 8, and 9 are one-time setup.
+`python app.py`)** - Steps 1, 2, 5, 7, 8, and 9 are one-time setup.
 
 ---
 
@@ -411,24 +411,24 @@ This happens in Windows PowerShell due to its default security policy.
   ```
   Type `Y` and press Enter when prompted, then try activating again.
 - Alternatively, switch your VS Code terminal to Command Prompt: click the
-  dropdown arrow next to the `+` icon in the terminal panel → **Command
-  Prompt** — then use `venv\Scripts\activate.bat` instead.
+  dropdown arrow next to the `+` icon in the terminal panel -> **Command
+  Prompt** - then use `venv\Scripts\activate.bat` instead.
 
 ### ❌ `ModuleNotFoundError: No module named 'flask'`
 This means either:
 - Your virtual environment isn't activated (you won't see `(venv)` in the
-  prompt) — go back to [Step 6](#step-6--activate-the-virtual-environment).
-- Or you haven't installed dependencies yet — run
+  prompt) - go back to [Step 6](#step-6--activate-the-virtual-environment).
+- Or you haven't installed dependencies yet - run
   `pip install -r requirements.txt` again ([Step 7](#step-7--install-project-dependencies)).
 
 ### ❌ `{"error": "TMDB_API_KEY is missing. Add it to your .env file..."}` in the browser
 - You haven't created a `.env` file yet, or it's missing the key. Revisit
   [Step 9](#step-9--create-your-env-configuration-file).
-- Make sure the file is literally named `.env` (not `.env.txt` — Windows
-  sometimes hides file extensions; in File Explorer enable **View → File
+- Make sure the file is literally named `.env` (not `.env.txt` - Windows
+  sometimes hides file extensions; in File Explorer enable **View -> File
   name extensions** to check).
 - Restart the server (`Ctrl+C`, then `python app.py` again) after editing
-  `.env` — Flask does not reload environment variables automatically.
+  `.env` - Flask does not reload environment variables automatically.
 
 ### ❌ `TMDb rejected the API key (401 Unauthorized)`
 - Double-check you copied the **API Key (v3 auth)**, not the "API Read
@@ -443,20 +443,20 @@ Another program (or a previous run of this app) is already using port 5000.
 - Or run the app on a different port by editing the last line of `app.py`,
   changing `port=5000` to e.g. `port=5001`, then visit
   `http://127.0.0.1:5001` instead.
-- On macOS, port 5000 is sometimes used by AirPlay Receiver — you can
-  disable it in **System Settings → General → AirDrop & Handoff**, or just
+- On macOS, port 5000 is sometimes used by AirPlay Receiver - you can
+  disable it in **System Settings -> General -> AirDrop & Handoff**, or just
   use a different port as above.
 
 ### ❌ Page loads but no posters / images appear
-- Check your internet connection — poster images are loaded directly from
+- Check your internet connection - poster images are loaded directly from
   TMDb's image servers (`image.tmdb.org`), not stored locally.
 - Some very new or obscure titles genuinely have no poster in TMDb's
-  database — the app will show a placeholder icon in that case, which is
+  database - the app will show a placeholder icon in that case, which is
   expected behavior.
 
 ### ❌ Changes to code don't appear in the browser
 - Make sure the terminal still shows the server running. If you edited
-  `.env`, you must stop (`Ctrl+C`) and restart (`python app.py`) — only
+  `.env`, you must stop (`Ctrl+C`) and restart (`python app.py`) - only
   code in `.py`, `.html`, `.css`, `.js` files auto-reloads because
   `debug=True` is enabled.
 - Try a hard refresh in the browser: `Ctrl+Shift+R` (Windows/Linux) or
@@ -509,7 +509,7 @@ The Movie Database API (external, themoviedb.org)
   grid, modal).
 - **`static/js/script.js`** handles all the interactivity: submitting
   searches, rendering movie cards, opening the details modal, and toggling
-  the theme — using the browser's built-in `fetch()` to talk to the Flask
+  the theme - using the browser's built-in `fetch()` to talk to the Flask
   API endpoints.
 - **`static/css/style.css`** contains all visual styling, the dark/light
   theme variables, the responsive grid layout, and the loading animation.
@@ -521,7 +521,7 @@ The Movie Database API (external, themoviedb.org)
 - Add pagination controls so you can browse beyond the first page of search
   results (the API already returns `total_pages`).
 - Add a "favorites" list using browser `localStorage` (in a real browser
-  environment — not inside Claude.ai Artifacts, where storage APIs differ).
+  environment - not inside Claude.ai Artifacts, where storage APIs differ).
 - Filter search results by genre or release year.
 - Deploy the app publicly using a service like Render, Railway, or PythonAnywhere.
 
