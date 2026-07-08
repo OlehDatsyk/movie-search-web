@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineSearch | Movie Search App</title>
+  <meta name="description" content="Search for movies, view ratings, cast, genres and trailers." />
+
+  <!-- Google Fonts: Bebas Neue (cinema marquee display) + Manrope (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body data-theme="dark">
+
+  <!-- ======================= HEADER ======================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <i class="fa-solid fa-clapperboard"></i>
+        <span>Cine<strong>Search</strong></span>
+      </a>
+
+      <form id="search-form" class="search-form" autocomplete="off">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input
+          id="search-input"
+          type="text"
+          name="query"
+          placeholder="Search for a movie title..."
+          aria-label="Search for a movie"
+        />
+        <button type="submit" class="search-btn">Search</button>
+      </form>
+
+      <button id="theme-toggle" class="icon-btn" title="Toggle dark / light mode" aria-label="Toggle theme">
+        <i class="fa-solid fa-sun"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero">
+    <div class="container">
+      <h1>Find your next favorite movie</h1>
+      <p>Search thousands of titles &mdash; ratings, casts, genres and trailers, all in one place.</p>
+    </div>
+  </section>
+
+  <!-- ======================= MAIN CONTENT ======================= -->
+  <main class="container">
+
+    <div class="section-heading">
+      <h2 id="results-heading">Popular Right Now</h2>
+      <span id="results-count" class="results-count"></span>
+    </div>
+
+    <!-- Loading spinner -->
+    <div id="loader" class="loader-wrap" hidden>
+      <div class="film-loader">
+        <i class="fa-solid fa-film"></i>
+      </div>
+      <p>Loading movies&hellip;</p>
+    </div>
+
+    <!-- Error banner -->
+    <div id="error-banner" class="error-banner" hidden></div>
+
+    <!-- Movie grid -->
+    <div id="movie-grid" class="movie-grid"></div>
+
+    <!-- Empty state -->
+    <div id="empty-state" class="empty-state" hidden>
+      <i class="fa-solid fa-ghost"></i>
+      <p>No movies found. Try a different search.</p>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built with Flask &amp; The Movie Database (TMDb) API. Not endorsed or certified by TMDb.</p>
+    </div>
+  </footer>
+
+  <!-- ======================= MOVIE DETAILS MODAL ======================= -->
+  <div id="movie-modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close-modal aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="modal-body" class="modal-body">
+        <!-- Filled dynamically by JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
