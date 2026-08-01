@@ -57,24 +57,24 @@ Once everything is installed, your folder will look like this:
 
 ```
 movie-search-app/
-├── app.py                     # Main Flask application (routes / API endpoints)
-├── config.py                  # Loads settings & the API key from .env
-├── requirements.txt           # List of Python packages this project needs
-├── .env                       # YOUR secret API key goes here (you will create this)
-├── .env.example                # Template showing what .env should contain
-├── .gitignore                 # Tells Git which files NOT to track (e.g. .env)
-├── README.md                  # This file
+├── app.py # Main Flask application (routes / API endpoints)
+├── config.py # Loads settings & the API key from .env
+├── requirements.txt # List of Python packages this project needs
+├── .env # YOUR secret API key goes here (you will create this)
+├── .env.example # Template showing what .env should contain
+├── .gitignore # Tells Git which files NOT to track (e.g. .env)
+├── README.md # This file
 ├── services/
 │   ├── __init__.py
-│   └── tmdb_service.py        # All communication with the TMDb API happens here
+│   └── tmdb_service.py # All communication with the TMDb API happens here
 ├── templates/
-│   └── index.html             # The single HTML page of the app
+│   └── index.html # The single HTML page of the app
 └── static/
     ├── css/
-    │   └── style.css          # All styling (dark mode, layout, animations)
+    │   └── style.css # All styling (dark mode, layout, animations)
     ├── js/
-    │   └── script.js          # Search logic, rendering, modal, theme toggle
-    └── images/                # (empty folder, reserved for any local assets)
+    │   └── script.js # Search logic, rendering, modal, theme toggle
+    └── images/ # (empty folder, reserved for any local assets)
 ```
 
 > 💡 **Why is the code split into files like this?** Separating configuration
