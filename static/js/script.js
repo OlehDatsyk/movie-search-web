@@ -1,5 +1,5 @@
 /**
- * CineSearch — front-end application logic.
+ * CineSearch - front-end application logic.
  *
  * Responsibilities:
  *  - Fetch popular movies on first load

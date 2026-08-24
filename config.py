@@ -21,7 +21,7 @@ class Config:
     # Secret key used by Flask for session signing, CSRF protection, etc.
     SECRET_KEY = os.environ.get("SECRET_KEY", "dev-secret-key-change-me")
 
-    # The Movie Database (TMDb) API key — REQUIRED.
+    # The Movie Database (TMDb) API key - REQUIRED.
     # Get a free key at: https://www.themoviedb.org/settings/api
     TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "")
 

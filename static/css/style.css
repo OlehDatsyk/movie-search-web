@@ -1,5 +1,5 @@
 /* =========================================================================
-   CineSearch — Stylesheet
+   CineSearch - Stylesheet
    Design concept: a night-time cinema marquee. Near-black backgrounds,
    warm marquee-bulb gold as the hero accent, deep velvet red for ratings,
    condensed poster-style display type paired with a clean grotesque body
@@ -165,7 +165,7 @@ input:focus-visible{
 .icon-btn:hover{ background: var(--surface-hover); }
 
 /* =========================================================================
-   Hero — the marquee. Signature motif: a row of "marquee bulbs" and a
+   Hero - the marquee. Signature motif: a row of "marquee bulbs" and a
    film-strip sprocket border beneath it.
    ========================================================================= */
 .hero{
@@ -338,7 +338,7 @@ input:focus-visible{
 }
 
 /* =========================================================================
-   Loading animation — spinning film reel
+   Loading animation - spinning film reel
    ========================================================================= */
 .loader-wrap{
   display: flex;
@@ -409,7 +409,7 @@ input:focus-visible{
 }
 
 /* =========================================================================
-   Modal — movie details
+   Modal - movie details
    ========================================================================= */
 .modal{
   position: fixed;

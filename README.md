@@ -283,7 +283,7 @@ key - it takes about 5 minutes to get one.
 5. Choose **Developer** (the free option for individual/non-commercial use).
 6. Fill out the short form:
    - **Application Name:** e.g. "CineSearch Learning Project"
-   - **Application URL:** you can enter `http://localhost:5000`
+   - **Application URL:** you can enter `http://localhost:8000`
    - **Application Summary:** e.g. "A personal project to search for movies
      while learning Flask."
    - Accept the terms of use.
@@ -352,8 +352,8 @@ Expected terminal output:
  * Serving Flask app 'app'
  * Debug mode: on
  * Running on all addresses (0.0.0.0)
- * Running on http://127.0.0.1:5000
- * Running on http://192.168.x.x:5000
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.x.x:8000
 Press CTRL+C to quit
  * Restarting with stat
  * Debugger is active!
@@ -362,20 +362,20 @@ Press CTRL+C to quit
 
 The important line is:
 ```
- * Running on http://127.0.0.1:5000
+ * Running on http://127.0.0.1:8000
 ```
 
-This tells you the app is live locally on port `5000`.
+This tells you the app is live locally on port `8000`.
 
 ---
 
 ## Step 11 - Use the app
 
 1. Hold **Ctrl** (or **Cmd** on macOS) and click the
-   `http://127.0.0.1:5000` link in the VS Code terminal - or open your
+   `http://127.0.0.1:8000` link in the VS Code terminal - or open your
    browser manually and go to:
    ```
-   http://127.0.0.1:5000
+   http://127.0.0.1:8000
    ```
 2. You should see the CineSearch homepage with a grid of currently popular
    movies.
@@ -437,13 +437,13 @@ This means either:
 - Make sure there are no extra spaces or quote marks around the key in
   `.env`.
 
-### ❌ `Address already in use` / `port 5000 is in use`
-Another program (or a previous run of this app) is already using port 5000.
+### ❌ `Address already in use` / `port 8000 is in use`
+Another program (or a previous run of this app) is already using port 8000.
 - Close any other terminal windows running `python app.py`.
 - Or run the app on a different port by editing the last line of `app.py`,
-  changing `port=5000` to e.g. `port=5001`, then visit
+  changing `port=8000` to e.g. `port=5001`, then visit
   `http://127.0.0.1:5001` instead.
-- On macOS, port 5000 is sometimes used by AirPlay Receiver - you can
+- On macOS, port 8000 is sometimes used by AirPlay Receiver - you can
   disable it in **System Settings -> General -> AirDrop & Handoff**, or just
   use a different port as above.
 

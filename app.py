@@ -100,4 +100,4 @@ app = create_app()
 if __name__ == "__main__":
     # debug=True gives auto-reload + detailed error pages during development.
     # Turn this off (debug=False) before deploying to production.
-    app.run(debug=True, host="0.0.0.0", port=5000)
+    app.run(debug=True, host="0.0.0.0", port=8000)
