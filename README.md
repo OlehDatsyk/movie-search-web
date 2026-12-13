@@ -1,5 +1,9 @@
 # 🎬 CineSearch - Movie Search Web Application
 
+> **Live demo:** [movie-search-web-3k0i.onrender.com](https://movie-search-web-3k0i.onrender.com) · **Repository:** [OlehDatsyk/movie-search-web](https://github.com/OlehDatsyk/movie-search-web)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+
 CineSearch is a full-stack movie search web app built with **Python (Flask)** on
 the backend and **HTML / CSS / vanilla JavaScript** on the frontend. It lets you
 search thousands of movies and view posters, ratings, genres, cast, and trailer
